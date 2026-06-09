@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap');
+
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+*{
+    margin: 0%;
+    font-family: 'Google Sans Flex';
+    /* border: 1px solid red; */
+}
+
+body{
+    background: #BADCEB;
+    background: linear-gradient(90deg, rgba(186, 220, 235, 1) 0%, rgba(57, 231, 237, 1) 74%, rgba(94, 156, 204, 1) 100%);
+}
+
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid white;
+    color: white;
+}
+
+.menu{
+    display: flex;
+    width: 20%;
+    margin-right: 3%;
+    font-size: 40px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.sa{
+    color: white;
+}
+
+.nome{
+    display: flex;
+    align-items: center;
+    margin: 1%;
+    font-size: 40px;
+}
+
+.img-principal{
+    width: 20%;
+    height: 20%;
+    margin: 1%;
+    border-radius: 20%;
+}
+
+.da{
+    display: flex;
+    justify-items: column;
+    font-size: 40px;
+    font-weight: 500;
+    margin-left: 5%;
+    margin-top: 1.5%;
+    width: 600px;
+}
+
+.ap{
+    margin-right: 1%;
+    margin-left: 60%;
+    position: relative;
+    margin-top: -30%;
+    color: white;
+    font-size: 25px;
+    font-weight: 300;
+    padding: 1%;
+}
+
+.mu{
+    margin-top: 1%;
+}
+
+.butto{
+    margin-top: 2%;
+    height: 100px;
+    width: 400px;
+    background: white;
+    border-radius: 10px;
+    font-size: 30pt;
+    border: none;
+}
+
+.imagens{
+    margin-left: 1.5%;
+    display: flex;
+    flex-direction: column;
+    width: 70px;
+    margin-top: -180px;
+}
+.inst{
+    margin-top: 25px;
+}
+.email{
+    margin-top: 25px;
+}
+
+.text{
+    font-size: 35pt;
+    font-weight: 600;
+    white-space: pre-wrap;
+    margin-left: -18%;
+}
+
+hr{
+    margin-top: 20px;
+    color: white;
+    
+}
+.fa{
+    display: flex;
+    font-size: 30pt;
+    color: white;
+    margin-top: 30px;
+    flex-direction: column;
+    align-items: center;
+}
+h2{
+    margin-top: 20px;
+}
+li{
+    margin-top: 2px;
+}
