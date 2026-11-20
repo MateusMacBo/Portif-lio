@@ -1,0 +1,90 @@
+.cabecalho{
+    height: 16%;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+}
+.cabecalho-menu{
+    height: 100%;
+    width: 50%;
+
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 200%;
+    font-weight: 500;
+}
+.sobre{
+    padding: 0.5% 2%;
+    background-color: #68AECB;
+    border-radius: 12%;
+}
+.contatos{
+    padding: 0.5% 0%;
+}
+.experiencia{
+    padding: 0.5% 0%;
+}
+
+
+.principal{
+    height: 94%;
+    width: 100%;
+    margin-top: 2%;
+}
+.principal-superior{
+    display: flex;
+    flex-direction: row;
+
+    height: 50%;
+    width: 100%;
+}
+.principal-inferior{
+    display: flex;
+    flex-direction: row;
+
+    height: 50%;
+    width: 100%;
+}
+
+.principal-superior-esquerdo{
+    height: 100%;
+    width: 40%;
+
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-principal{
+    width: 50%;
+    height: 50%;
+
+    object-fit: cover;
+    border-radius: 20%;
+}
+
+.principal-superior-direito{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 60%;
+    height: 100%;
+    padding: 0% 5%;
+    box-sizing: border-box;
+
+    flex-shrink: 0;
+}
+h2{
+    display: flex; 
+    justify-content: center;
+
+    font-size: 300%; 
+    font-weight: 550;
+}
+p{
+    font-size: 250%;
+    margin-top: 1%;
+    width: 85%;
+}

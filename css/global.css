@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap');
+
+a{text-decoration: none; color: inherit; color: white;}
+p{color: white;}
+h2{color: white;}
+h3{color: white;}
+
+*{
+    margin: 0%;
+    font-family: 'Google Sans Flex';
+    /* border: 1px solid red; */
+}
+
+body{
+    background: #BADCEB;
+    background: linear-gradient(90deg, rgba(186, 220, 235, 1) 0%, rgba(57, 231, 237, 1) 74%, rgba(94, 156, 204, 1) 100%);
+}
