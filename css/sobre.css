@@ -1,25 +1,26 @@
-.cabecalho{
-    height: 16%;
-    width: 100%;
-
-    display: flex;
-    justify-content: center;
+.cabecalho {
+  width: 100%;
+  padding-top: 0;
+  display: flex;
+  justify-content: center;
 }
-.cabecalho-menu{
-    height: 100%;
-    width: 50%;
 
-    display: flex;
-    justify-content: space-between;
+.cabecalho-menu {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 200%;
+  font-weight: 500;
+}
 
-    font-size: 200%;
-    font-weight: 500;
+.sobre {
+  padding: 0.5% 2%;
+  background-color: #68AECB;
+  border-radius: 0 0 20% 20%;
+  height: fit-content;
 }
-.sobre{
-    padding: 0.5% 2%;
-    background-color: #68AECB;
-    border-radius: 12%;
-}
+
 .contatos{
     padding: 0.5% 0%;
 }
@@ -28,24 +29,27 @@
 }
 
 
-.principal{
-    height: 94%;
-    width: 100%;
-    margin-top: 2%;
+.principal {
+  display: flex;
+  flex-direction: column; /* Garante que a seção inferior fique sempre abaixo da superior */
+  width: 100%;
+  margin-top: 2%;
 }
-.principal-superior{
-    display: flex;
-    flex-direction: row;
 
-    height: 50%;
-    width: 100%;
+.principal-superior {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: auto; /* Evita que a imagem ou o texto vazem para baixo */
 }
-.principal-inferior{
-    display: flex;
-    flex-direction: row;
 
-    height: 50%;
-    width: 100%;
+.principal-inferior {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: auto;
+  margin-top: 3%;
+  color: white;
 }
 
 .principal-superior-esquerdo{
@@ -58,8 +62,8 @@
     align-items: center;
 }
 .img-principal{
-    width: 50%;
-    height: 50%;
+    width: 55%;
+    height: 55%;
 
     object-fit: cover;
     border-radius: 20%;
@@ -81,10 +85,29 @@ h2{
     justify-content: center;
 
     font-size: 300%; 
-    font-weight: 550;
+    font-weight: 55%;
 }
 p{
-    font-size: 250%;
+    font-size: 210%;
     margin-top: 1%;
     width: 85%;
+}
+
+.principal-inferior-esquerdo{
+    width: 40%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    object-fit: cover;
+}
+.lista-esquerda{width: 80%; font-size: 200%;}
+
+.principal-inferior-direito{
+    width: 60%;
+    height: 80%;
+    margin-left: 10%;
+}
+.lista-direita{
+    width: 80%; font-size: 200%;
 }
